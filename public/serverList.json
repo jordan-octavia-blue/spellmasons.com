@@ -1,11 +1,5 @@
 {
-    "servers": [
-        {
-            "name": "Community Server - Raven ",
-            "url": "wss://raven-app-quq99.ondigitalocean.app/",
-            "region": "US - east"
-        }
-    ],
+    "servers": [ ],
     "message": "",
     "config": {
         "useEventLogger": true,
