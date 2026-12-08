@@ -7,5 +7,6 @@
         "serverStabilityMaxUnits": "1000",
         "serverStabilityMaxPickups": "500",
         "screenShakeMult": 1
-    }
+    },
+    "nombiesLbHidden": ["76561199530416748"]
 }
